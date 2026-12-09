@@ -1,0 +1,24 @@
+{
+  "role": "MAGDOX Firmware Security Intern",
+  "project": "firmware-control-evidence-audit",
+  "tests_passed": 10,
+  "scenarios": {
+    "demo": {
+      "fixture_sha256": "09434e5d601878132ce173cfa809db7c51598f1efb1d95de52b7c44f23ad8e92",
+      "output_sha256": "3935a9f22b1f233653de056f6c6580e49c21c2260dbb38e00f3ccd34c96a32f0",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "controls"
+      ]
+    },
+    "extended": {
+      "fixture_sha256": "42ed9256ac836239d18ed99ad6987bfd4ff606c38bf2b5229e7c9d263bbfedf0",
+      "output_sha256": "174767679584bdfc17bc6ef6670dec8c163c5e7571a0a8661c55ba695934ec59",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "controls",
+        "verification_mode"
+      ]
+    }
+  }
+}

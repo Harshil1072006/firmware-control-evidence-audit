@@ -1,0 +1,35 @@
+{
+  "controls": [
+    {
+      "control": "debug_disabled",
+      "evidence": [
+        "mock-2"
+      ],
+      "reason": "consistent",
+      "status": "mismatch"
+    },
+    {
+      "control": "rollback_guard",
+      "evidence": [],
+      "reason": "no_evidence",
+      "status": "unknown"
+    },
+    {
+      "control": "updates_signed",
+      "evidence": [
+        "mock-3",
+        "mock-4"
+      ],
+      "reason": "conflicting_evidence",
+      "status": "unknown"
+    },
+    {
+      "control": "verified_boot",
+      "evidence": [
+        "mock-1"
+      ],
+      "reason": "consistent",
+      "status": "pass"
+    }
+  ]
+}

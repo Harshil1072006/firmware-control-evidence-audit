@@ -1,0 +1,61 @@
+{
+  "controls": [
+    {
+      "admissible": [
+        "dd-a",
+        "dd-b"
+      ],
+      "control": "debug_disabled",
+      "excluded": [],
+      "expected": true,
+      "independent_issuers": 2,
+      "reason": "quorum_met",
+      "status": "mismatch"
+    },
+    {
+      "admissible": [
+        "rg-a",
+        "rg-duplicate-source"
+      ],
+      "control": "rollback_guard",
+      "excluded": [],
+      "expected": true,
+      "independent_issuers": 1,
+      "reason": "insufficient_independent_evidence",
+      "status": "unknown"
+    },
+    {
+      "admissible": [
+        "us-a",
+        "us-b"
+      ],
+      "control": "updates_signed",
+      "excluded": [],
+      "expected": true,
+      "independent_issuers": 2,
+      "reason": "conflict",
+      "status": "unknown"
+    },
+    {
+      "admissible": [
+        "vb-a",
+        "vb-b"
+      ],
+      "control": "verified_boot",
+      "excluded": [
+        {
+          "id": "vb-z",
+          "reasons": [
+            "subject_mismatch",
+            "verification_not_reported_as_verified"
+          ]
+        }
+      ],
+      "expected": true,
+      "independent_issuers": 2,
+      "reason": "quorum_met",
+      "status": "pass"
+    }
+  ],
+  "verification_mode": "synthetic_external_results_only"
+}

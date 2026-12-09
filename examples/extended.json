@@ -1,0 +1,106 @@
+{
+  "required": {
+    "verified_boot": true,
+    "debug_disabled": true,
+    "updates_signed": true,
+    "rollback_guard": true
+  },
+  "evidence_policy": {
+    "as_of": "2027-01-15T00:00:00Z",
+    "trusted_issuers": [
+      "review-a",
+      "review-b"
+    ],
+    "subjects": {
+      "verified_boot": "fictional-release-41",
+      "debug_disabled": "fictional-release-41",
+      "updates_signed": "fictional-release-41",
+      "rollback_guard": "fictional-release-41"
+    },
+    "max_age_hours": 12,
+    "minimum_independent_issuers": 2
+  },
+  "records": [
+    {
+      "id": "vb-a",
+      "control": "verified_boot",
+      "value": true,
+      "issuer": "review-a",
+      "subject": "fictional-release-41",
+      "external_verification": "verified",
+      "observed_at": "2027-01-14T23:00:00Z"
+    },
+    {
+      "id": "vb-b",
+      "control": "verified_boot",
+      "value": true,
+      "issuer": "review-b",
+      "subject": "fictional-release-41",
+      "external_verification": "verified",
+      "observed_at": "2027-01-14T23:00:00Z"
+    },
+    {
+      "id": "vb-z",
+      "control": "verified_boot",
+      "value": false,
+      "issuer": "review-b",
+      "subject": "other-release",
+      "external_verification": "asserted",
+      "observed_at": "2027-01-14T23:00:00Z"
+    },
+    {
+      "id": "dd-a",
+      "control": "debug_disabled",
+      "value": false,
+      "issuer": "review-a",
+      "subject": "fictional-release-41",
+      "external_verification": "verified",
+      "observed_at": "2027-01-14T23:00:00Z"
+    },
+    {
+      "id": "dd-b",
+      "control": "debug_disabled",
+      "value": false,
+      "issuer": "review-b",
+      "subject": "fictional-release-41",
+      "external_verification": "verified",
+      "observed_at": "2027-01-14T23:00:00Z"
+    },
+    {
+      "id": "us-a",
+      "control": "updates_signed",
+      "value": true,
+      "issuer": "review-a",
+      "subject": "fictional-release-41",
+      "external_verification": "verified",
+      "observed_at": "2027-01-14T23:00:00Z"
+    },
+    {
+      "id": "us-b",
+      "control": "updates_signed",
+      "value": false,
+      "issuer": "review-b",
+      "subject": "fictional-release-41",
+      "external_verification": "verified",
+      "observed_at": "2027-01-14T23:00:00Z"
+    },
+    {
+      "id": "rg-a",
+      "control": "rollback_guard",
+      "value": true,
+      "issuer": "review-a",
+      "subject": "fictional-release-41",
+      "external_verification": "verified",
+      "observed_at": "2027-01-14T23:00:00Z"
+    },
+    {
+      "id": "rg-duplicate-source",
+      "control": "rollback_guard",
+      "value": true,
+      "issuer": "review-a",
+      "subject": "fictional-release-41",
+      "external_verification": "verified",
+      "observed_at": "2027-01-14T23:00:00Z"
+    }
+  ]
+}

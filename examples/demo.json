@@ -1,0 +1,30 @@
+{
+  "required": {
+    "verified_boot": true,
+    "debug_disabled": true,
+    "updates_signed": true,
+    "rollback_guard": true
+  },
+  "observations": [
+    {
+      "control": "verified_boot",
+      "value": true,
+      "evidence": "mock-1"
+    },
+    {
+      "control": "debug_disabled",
+      "value": false,
+      "evidence": "mock-2"
+    },
+    {
+      "control": "updates_signed",
+      "value": false,
+      "evidence": "mock-3"
+    },
+    {
+      "control": "updates_signed",
+      "value": true,
+      "evidence": "mock-4"
+    }
+  ]
+}
